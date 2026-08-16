@@ -1,4 +1,21 @@
 Projeto de Análise de Dados — Turma 05
+Base de dados
+
+A base utilizada no projeto é a `Base Varejo.csv`, obtida a partir da base de varejo disponibilizada no Kaggle:
+
+https://www.kaggle.com/datasets/namespaiva/base-varejo
+
+O arquivo `Base Varejo.csv` deve estar na mesma pasta do arquivo `analise.py`.
+
+### Execução do projeto
+
+1. Abra a pasta do projeto no Visual Studio Code.
+2. Abra o arquivo `analise.py`.
+3. Abra o terminal do Visual Studio Code.
+4. Execute o comando:
+
+
+
 1. Objetivo do projeto
 
 O objetivo deste projeto é realizar a leitura, transformação, limpeza e análise de uma base de dados de varejo utilizando Python.
